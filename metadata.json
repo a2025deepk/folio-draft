@@ -1,0 +1,6 @@
+{
+  "name": "FolioDraft",
+  "description": "Free, offline-ready PDF resume builder with live A4 preview, ATS-friendly templates, and instant vector PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
